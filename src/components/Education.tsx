@@ -301,16 +301,16 @@ export default function Education() {
                   className="group relative bg-white dark:bg-[#11131f] dark:bg-gradient-to-br dark:from-[#16192a] dark:via-[#11131f] dark:to-[#0c0e17] rounded-3xl overflow-hidden border border-gray-200/80 dark:border-indigo-500/15 shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_10px_35px_rgba(0,0,0,0.45)] hover:shadow-[0_20px_45px_rgba(0,0,0,0.08)] transition-all duration-500 flex flex-col justify-between"
                 >
                   {/* Top Bar inside Card */}
-                  <div className="p-6 sm:p-8 pb-4 flex items-center justify-between gap-4 border-b border-gray-100 dark:border-zinc-800">
-                    <div className="flex items-center gap-2.5">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                  <div className="p-6 sm:p-8 pb-4 flex items-center justify-between gap-3 sm:gap-4 border-b border-gray-100 dark:border-zinc-800">
+                    <div className="flex min-w-0 items-center gap-2.5">
+                      <span className="w-2 h-2 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
                       <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
                         {cert.institution}
                       </span>
                     </div>
 
-                    <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-500/30">
-                      <CheckCircle2 size={11} />
+                    <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-[10px] font-mono font-semibold px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-500/30">
+                      <CheckCircle2 size={11} className="shrink-0" />
                       {cert.status}
                     </span>
                   </div>
